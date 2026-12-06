@@ -6,3 +6,34 @@ body {
 h1 {
   color: #000000;
 }
+body {
+  transition: background 0.3s;
+}
+
+button {
+  font: inherit;
+  font-weight: 800;
+  color: inherit;
+  background: transparent;
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+}
+
+body.swapped {
+  background: #000000;
+  color: #ff5fa2;
+}
+
+body.swapped h1 {
+  color: #ff5fa2;
+}
+
+body.swapped .project {
+  border-top-color: #ff5fa2;
+}
+
+body.swapped .project a {
+  color: #ff5fa2;
+}

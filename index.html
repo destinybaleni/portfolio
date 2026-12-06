@@ -13,6 +13,14 @@
    <header>
     <h1>Destiny</h1>
     <p>I studied systems development and I'm finishing my last module. I build websites with HTML and CSS, and JavaScript is next.</p>
+    <button id="swap">swap colours</button>
   </header> 
+  <script>
+  const button = document.querySelector("#swap");
+
+  button.addEventListener("click", function () {
+    document.body.classList.toggle("swapped");
+  });
+</script>
 </body>
 </html>
