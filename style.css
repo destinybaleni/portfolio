@@ -1,13 +1,38 @@
-body {
-  background: #ff5fa2;
-  color: #000000;
+html {
+  scroll-behavior: smooth;
 }
 
-h1 {
-  color: #000000;
-}
 body {
+  margin: 0;
+  background: #000000;
+  color: #ff5fa2;
+  font-family: "Bricolage Grotesque", sans-serif;
   transition: background 0.3s;
+}
+
+h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+header p {
+  max-width: 32ch;
+}
+
+a {
+  color: inherit;
+  font-weight: 800;
 }
 
 button {
@@ -21,19 +46,178 @@ button {
   cursor: pointer;
 }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+main section {
+  border-top: 4px solid currentColor;
+  padding: 1.5rem 0;
+  max-width: 40rem;
+}
+
+main section#posters {
+  max-width: 60rem;
+}
+
+.project + .project {
+  margin-top: 2rem;
+}
+
+.note {
+  font-style: italic;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skills li {
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  padding: 0.3rem 1rem;
+  font-weight: 800;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid currentColor;
+  transition: transform 0.2s;
+}
+
+.gallery img:hover {
+  transform: rotate(-2deg);
+}
+
 body.swapped {
-  background: #000000;
-  color: #ff5fa2;
+  background: #ff5fa2;
+  color: #000000;
 }
 
-body.swapped h1 {
-  color: #ff5fa2;
+header {
+  padding: 2rem;
 }
 
-body.swapped .project {
-  border-top-color: #ff5fa2;
+h1 {
+  font-size: 22vw;
+  font-weight: 800;
+  line-height: 0.9;
+  margin: 0;
 }
 
-body.swapped .project a {
-  color: #ff5fa2;
+h2 {
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+
+h3 {
+  font-size: 2rem;
+  margin: 0 0 0.5rem;
+}
+
+p {
+  font-size: 1.4rem;
+  line-height: 1.4;
+}
+
+header p {
+  max-width: 32ch;
+}
+
+a {
+  color: inherit;
+  font-weight: 800;
+}
+
+button {
+  font: inherit;
+  font-weight: 800;
+  color: inherit;
+  background: transparent;
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  padding: 0.6rem 1.4rem;
+  cursor: pointer;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+main {
+  padding: 2rem;
+}
+
+main section {
+  border-top: 4px solid currentColor;
+  padding: 1.5rem 0;
+  max-width: 40rem;
+}
+
+main section#posters {
+  max-width: 60rem;
+}
+
+.project + .project {
+  margin-top: 2rem;
+}
+
+.note {
+  font-style: italic;
+}
+
+.skills {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skills li {
+  border: 3px solid currentColor;
+  border-radius: 999px;
+  padding: 0.3rem 1rem;
+  font-weight: 800;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 3px solid currentColor;
+  transition: transform 0.2s;
+}
+
+.gallery img:hover {
+  transform: rotate(-2deg);
 }
