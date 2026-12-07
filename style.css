@@ -310,3 +310,28 @@ body.swapped .strip {
     animation: none;
   }
 }
+
+
+
+
+main section {
+  max-width: 60rem;
+}
+
+main section p {
+  text-align: left;
+}
+
+header p {
+  max-width: none;
+  text-align: left;
+  margin: 1.5rem 0;
+}
+
+#about {
+  max-width: none;
+}
+
+#about p {
+  text-align: left;
+}
