@@ -10,104 +10,6 @@ body {
   transition: background 0.3s;
 }
 
-h2 {
-  font-size: 3rem;
-  font-weight: 800;
-  margin: 0 0 1rem;
-}
-
-h3 {
-  font-size: 2rem;
-  margin: 0 0 0.5rem;
-}
-
-p {
-  font-size: 1.4rem;
-  line-height: 1.4;
-}
-
-header p {
-  max-width: 32ch;
-}
-
-a {
-  color: inherit;
-  font-weight: 800;
-}
-
-button {
-  font: inherit;
-  font-weight: 800;
-  color: inherit;
-  background: transparent;
-  border: 3px solid currentColor;
-  border-radius: 999px;
-  padding: 0.6rem 1.4rem;
-  cursor: pointer;
-}
-
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  margin-top: 2rem;
-}
-
-main {
-  padding: 2rem;
-}
-
-main section {
-  border-top: 4px solid currentColor;
-  padding: 1.5rem 0;
-  max-width: 40rem;
-}
-
-main section#posters {
-  max-width: 60rem;
-}
-
-.project + .project {
-  margin-top: 2rem;
-}
-
-.note {
-  font-style: italic;
-}
-
-.skills {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.6rem;
-}
-
-.skills li {
-  border: 3px solid currentColor;
-  border-radius: 999px;
-  padding: 0.3rem 1rem;
-  font-weight: 800;
-}
-
-.gallery {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-  gap: 1rem;
-}
-
-.gallery img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border: 3px solid currentColor;
-  transition: transform 0.2s;
-}
-
-.gallery img:hover {
-  transform: rotate(-2deg);
-}
-
 body.swapped {
   background: #ff5fa2;
   color: #000000;
@@ -118,10 +20,11 @@ header {
 }
 
 h1 {
-  font-size: 22vw;
+  font-size: clamp(2.5rem, 9vw, 8rem);
   font-weight: 800;
   line-height: 0.9;
   margin: 0;
+  animation: slide-in 0.7s ease-out;
 }
 
 h2 {
@@ -220,4 +123,67 @@ main section#posters {
 
 .gallery img:hover {
   transform: rotate(-2deg);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.me {
+  width: clamp(3rem, 10vw, 8rem);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border: 4px solid currentColor;
+  transform: rotate(4deg);
+  transition: transform 0.3s;
+  animation: wobble 1s ease-in-out 0.7s;
+  flex-shrink: 0;
+}
+
+.me:hover {
+  transform: rotate(-3deg) scale(1.04);
+}
+
+.me-left {
+  transform: rotate(-4deg);
+  animation: wobble-left 1s ease-in-out 0.7s;
+}
+
+.me-left:hover {
+  transform: rotate(3deg) scale(1.04);
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes wobble {
+  0% { transform: rotate(4deg); }
+  30% { transform: rotate(-8deg); }
+  60% { transform: rotate(10deg); }
+  100% { transform: rotate(4deg); }
+}
+
+@keyframes wobble-left {
+  0% { transform: rotate(-4deg); }
+  30% { transform: rotate(8deg); }
+  60% { transform: rotate(-10deg); }
+  100% { transform: rotate(-4deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  h1,
+  .me {
+    animation: none;
+  }
 }
