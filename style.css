@@ -187,3 +187,126 @@ main section#posters {
     animation: none;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+header {
+  border: 4px solid currentColor;
+  margin: 1.5rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+header p {
+  margin: 1.5rem auto;
+}
+
+nav {
+  justify-content: center;
+}
+
+main section {
+  margin: 0 auto 2.5rem;
+}
+
+h2 {
+  text-align: center;
+}
+
+.project a {
+  display: block;
+  margin-top: 0.75rem;
+}
+
+.skills {
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.strip {
+  overflow: hidden;
+  background: #ff5fa2;
+  color: #000000;
+  margin: 2rem 0;
+}
+
+body.swapped .strip {
+  background: #000000;
+  color: #ff5fa2;
+}
+
+.strip-track {
+  display: flex;
+  width: max-content;
+  animation: scroll 20s linear infinite;
+}
+
+.strip-group {
+  display: flex;
+}
+
+.strip span {
+  font-size: 2rem;
+  font-weight: 800;
+  padding: 0.6rem 2rem;
+  white-space: nowrap;
+}
+
+@keyframes scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.project {
+  border: 3px solid currentColor;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 0 currentColor;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0 currentColor;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .strip-track {
+    animation: none;
+  }
+}
